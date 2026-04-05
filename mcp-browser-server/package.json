@@ -1,0 +1,27 @@
+{
+  "name": "mcp-browser-server",
+  "version": "1.0.0",
+  "description": "A custom MCP server for web browsing — fetch pages, search the web, extract content and links",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.1",
+    "cheerio": "^1.0.0",
+    "node-fetch": "^3.3.2",
+    "zod": "^3.22.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "browser",
+    "web-scraping",
+    "cursor"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: mcp-browser-server
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm install
+    startCommand: node src/index.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
